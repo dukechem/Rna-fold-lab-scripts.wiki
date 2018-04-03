@@ -1,10 +1,12 @@
-== Description ==
+### == Description ==
 
 This project analyzes MC-Flashfold output for randomized RNA seq inputs. 
-The code is kept on github at [https://github.com/dukechem/Rna-fold-lab-scripts].
+The code is kept on github at [https://github.com/dukechem/Rna-fold-lab-scripts](https://github.com/dukechem/Rna-fold-lab-scripts)
 
 ### == Prerequisites == 
-MC-Flashfold software. Download MC-Flashfold-v34.zip [https://major.iric.ca/mc-tools/releases/MC-Flashfold-v34.zip] version 3.4 (May 2015) from Major's lab  [https://major.iric.ca/mc-tools/] and follow included pdf instructions to setup to run on linux or Macintosh osx. 
+* python3 on mac-os-x or Linux. 
+
+* MC-Flashfold software. Download [MC-Flashfold-v34.zip ](https://major.iric.ca/mc-tools/releases/MC-Flashfold-v34.zip) version 3.4 (May 2015) from [Major's lab](https://major.iric.ca/mc-tools/) and follow included pdf instructions to setup to run on Linux or Macintosh osx. 
 
 ### == General Protocol ==
 The procedure has the following scripts run from command line script(s), with output (stdout) from each step piped to input of next step (stdin).
